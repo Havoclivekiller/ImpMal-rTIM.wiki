@@ -117,3 +117,20 @@ You can change values here to modify the ship however you like, especially if yo
 [EffectsTab]
 
 Typical Effects tab from other sheets. However, with the change that it has Conditions for the Ship - Evasive Maneuvers, Silent Running and Escort Voidship (Fighter). Each granting the bonuses/penalties connected to them. You can even specify the SL penalty for Evasive Maneuvers. Only Escort Voidship can be taken more than once.
+
+# Actor Settings
+[Actor Settings]
+
+# Module Settings
+[Module Settings]
+
+# Test Dialog
+[Test Dialog]
+
+# Chat Messages
+[Img]
+
+When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. 
+
+# Scripting
+There is an additional option - Voidship Options which is for Actions, it is called before VoidshipMessage is posted. You can check the `voidship-message-model.js` to see what options are handled by which Action. You can also check the `active-effects.js` to see examples for this as well as for others.
