@@ -86,8 +86,34 @@ Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight 
 
 Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
 
-Here you can: Launch a Torpedo Salvo (only sets the weapon to be reloaded), Torpedo Salvo Test (make a test against enemy Voidship) and Reload Torpedoes (requires Action Points to use).
+Here you can: Launch a Torpedo Salvo (only sets the weapon to be reloaded), Torpedo Salvo Test (make a test against enemy Voidship) and Reload Torpedoes (requires Action Points to use). Salvos are used when a Torpedo Salvo Test is made.
 
 [NovaCannon]
 
-This isn't in the homebrew, but was added for future and those that want to use it. Nova Cannons can only be installed in Prow or Keel locations and have a minimum range of 6 hexes with typically a maximum of 40. You make a test (using the first button) without targeting anybody (which is a Hard (-20) test). If you succeed, the weapon explodes in chosen hex, hitting those in it and next to it. This uses Zones, so you need to create a specific zone that encompasses these spots. Then you select to add the effect to the Zone from the chat. If you failed the test, the missile stil launches and explodes, but where it does depends on the amount of -SL (in hexes) and a d10 roll (odds it goes forward, even goes backward), thus a -3SL with 6 means it exploded three hexes before your target. When the damage is applied (to a random location), if Hull damage was done, the Nova Cannon can also deal Critical Damage - the only weapon capable of doing this.
+This isn't in the homebrew, but was added for future and those that want to use it. Nova Cannons can only be installed in Prow or Keel locations and have a minimum range of 6 hexes with typically a maximum of 40. You make a test (using the first button) without targeting anybody (which is a Hard (-20) test). If you succeed, the weapon explodes in chosen hex, hitting those in it and next to it. This uses Zones, so you need to create a specific zone that encompasses these spots. Then you select to add the effect to the Zone from the chat. If you failed the test, the missile stil launches and explodes, but where it does depends on the amount of -SL (in hexes) and a d10 roll (odds it goes forward, even goes backward), thus a -3SL with 6 means it exploded three hexes before your target. When the damage is applied (to a random location), if Hull damage was done, the Nova Cannon can also deal Critical Damage - the only weapon capable of doing this. Also, the weapon requires a Reload each time it is used.
+
+## Roles Tab
+
+[RoleTab]
+
+This shows up only if there are any Roles on the Ship. Here you can make tests with Ship Roles and assign Ship Members to them. When a Ship Role Test is made, it will reset the Cooldown, which goes up at the start of the ship's turn in combat (or if you click or right click the Cooldown). If there are no Ship Members, the Assign button will not show up, otherwise you can assign someone and Skill/Specialization fields will show up. You can select a Skill here and it will apply that character's skill Advances to the Ship, as well as Specialization Advances if they have any in that Skill (Specialization). Only the highest is taken from all Roles.
+
+## Components Tab
+
+[ComponentsTab]
+
+This shows p only if there are any Components on the Ship. Here you can see how many Ship Points the ship is worth and how much Space the components (or others) use up. Essential Components must be swapped, as there can only be one of the subtype (like only one Bridge). Supplemental are divided by Combat and NonCombat. The pips indicate the cost in Ship Points.
+
+## Modifiers Tab
+
+[Modifiers]
+
+[Modifiers2]
+
+You can change values here to modify the ship however you like, especially if you do not use a Hull. Each option has a tooltip to indicate what it does. These changes can be modified by things like components.
+
+## Effects Tab
+
+[EffectsTab]
+
+Typical Effects tab from other sheets. However, with the change that it has Conditions for the Ship - Evasive Maneuvers, Silent Running and Escort Voidship (Fighter). Each granting the bonuses/penalties connected to them. You can even specify the SL penalty for Evasive Maneuvers. Only Escort Voidship can be taken more than once.
