@@ -64,7 +64,7 @@ These show up only if there are any. Clicking on one will pop up the sheet.
 
 [Combat Tab]
 
-This is the Combat tab. It will always default to this tab. Here most combat actions will take place.
+This is the Combat tab. It will always default to this tab. Here most combat actions will take place. Also, Critical/Catastrophic Damage items will show up here.
 
 [Actions]
 
@@ -116,13 +116,18 @@ This shows p only if there are any Components on the Ship. Here you can see how 
 
 [Modifiers2]
 
-You can change values here to modify the ship however you like, especially if you do not use a Hull. Each option has a tooltip to indicate what it does. These changes can be modified by things like components.
+You can change values here to modify the ship however you like, especially if you do not use a Hull. Each option has a tooltip to indicate what it does. These changes can be modified by things like components. Also, you can add/modify/remove Bonuses - these are granted by various automations but you can do whatever you want with them.
 
 ## Effects Tab
 
 [EffectsTab]
 
 Typical Effects tab from other sheets. However, with the change that it has Conditions for the Ship - Evasive Maneuvers, Silent Running and Escort Voidship (Fighter). Each granting the bonuses/penalties connected to them. You can even specify the SL penalty for Evasive Maneuvers. Only Escort Voidship can be taken more than once.
+
+# Ship Parts
+[shippart]
+
+Each item for the Ship is made from a single class item - Ship Part, which has a type - weapon, hull, component, etc. The type cannot be changed when its added to a Ship to not cause issues.
 
 # Actor Settings
 [Actor Settings]
