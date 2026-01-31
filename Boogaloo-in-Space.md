@@ -55,3 +55,29 @@ These show up only if there are any. Cost of getting one is not automated.
 These show up only if there are any. Clicking on one will pop up the sheet.
 
 ## Combat Tab
+
+[Combat Tab]
+
+This is the Combat tab. It will always default to this tab. Here most combat actions will take place.
+
+[Actions]
+
+Ship can perform Actions. Each will have represented Cost next to the name. After a test is made, a chat message with options will show up (if any). Some of these actions require targets (like Boarding) or additional requirements (Ramming requires you to be in a line to the target). Silent Running and Seek isn't fully automated to not reveal too much about the hidden enemies that the GM might have.
+
+[Ship Combat Stats]
+
+Each ship has combat stats represented here - Hull, OnFire! stacks, Fatigue/Morale, Shields and Armour. The button next to the Hull is Defy Death, shows up only if the Ship has the Defy Death option. If a ship has Armour or Shields set to Average, it will show up here as well. If a ship is Fatigued or Riots (due to Fatigue) it will show up under Fatigue.
+
+[Weapon Locations]
+
+Each ship has a Weapon Configuration, here you can set where what weapon goes. Sheet doesn't take into account restrictions - like only allowing certain weapons to be in Prow location, so please be advised. Each weapon will have its buttons here to be used in combat. Also, there isn't a limit or information if a weapon was used this moment in combat, so the user will need to remember that.
+
+[MacroLances]
+
+Macrobatteries and Lances share the same buttons. Attack and two preview. Attack needs a target to work and will take into consideration things like range but not if the target is in the cone of attack (like prow cone of 30 degrees), you need to check for that with Preview. Preview will show how far and what cone a weapon can shoot, while the half button will halve the range to see when you get the bonus for half range.
+
+[LandingBay]
+
+Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
+
+Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition), Bomber Run (make a test to commence a Bomber Run on target voidship), Assault Boarding (make a test to commence an Assault Boarding on target voidship) and Reload (requires Action Points to use).
