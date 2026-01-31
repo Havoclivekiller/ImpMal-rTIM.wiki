@@ -145,7 +145,7 @@ In Game Settings, you can set changes to how certain things are handled in the a
 Each Test Dialog can have special options (like Half Range or choosing how many Squadrons are nearby in Dogfight). The main one shows either one (yours) or two (if you targeted someone before clicking) ships with corresponding buttons for Detection, Evasion or Turret Ratings (target values will reduce the Modifier).
 
 # Chat Messages
-[Img]
+![Msg1](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message1.webp) ![Msg2](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message2.webp) ![Msg3](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message3.webp) ![Msg4](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message4.webp) ![Msg5](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message5.webp) ![Msg6](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message6.webp) ![Msg7](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message7.webp) ![Msg8](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message8.webp) ![Msg9](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/message9.webp)
 
 When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. Those that target other ships can only be used by the GM (due to permissions). Others like Roles will have their automation tied to tests and buttons on the sheet (next to them), so you will need to fiddle around. 
 
