@@ -18,4 +18,10 @@ At top you have the name and image representing the Actor (Ship). Two things wil
 
 [Movement Points]
 
-Each ship (except for stations) have Movement Points. The divider shows 
+Each ship (except for stations) have Movement Points. The divider shows how many Movement Points the ship needs to use before ending its turn (for odd number of points - this can be changed in the module settings). There are three buttons here - Movement Preview, Movement Toggle and Reset Movement. Last is self-explanatory. These points are also reset on the start of the ship's turn in combat. Movement Points aren't used outside of Combat.
+
+[Movement Preview]
+
+If you click Movement Preview or Movement Toggle, the token in the active scene will show movement range of the Ship, based on its Movement Actions and Turn Rating. It doesn't take into consideration things like Zones with more costly movement nor if the ship's movement is cheaper. Movement Preview will disappear after two seconds, after that you can use it again.
+
+Movement Toggle will stay and allows you to click on the field. If you click anywhere else than the highlighted hexes, it will toggle out. Otherwise it will move the ship one by one through the hexes. It might not turn the way you want, if you want a specific location, so for more precise movement, do smaller movements. Here, Turn Rating has a hidden variable, that is counted when Movement Toggle is used to know how many hexes the ship needs to move before being able to turn again.
