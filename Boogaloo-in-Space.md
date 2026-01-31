@@ -80,4 +80,14 @@ Macrobatteries and Lances share the same buttons. Attack and two preview. Attack
 
 Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
 
-Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition), Bomber Run (make a test to commence a Bomber Run on target voidship), Assault Boarding (make a test to commence an Assault Boarding on target voidship) and Reload (requires Action Points to use).
+Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight Test (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition), Bomber Run Test (make a test to commence a Bomber Run on target voidship), Assault Boarding Test (make a test to commence an Assault Boarding on target voidship) and Reload Squadrons Test (requires Action Points to use).
+
+[TorpedoBay]
+
+Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
+
+Here you can: Launch a Torpedo Salvo (only sets the weapon to be reloaded), Torpedo Salvo Test (make a test against enemy Voidship) and Reload Torpedoes (requires Action Points to use).
+
+[NovaCannon]
+
+This isn't in the homebrew, but was added for future and those that want to use it. Nova Cannons can only be installed in Prow or Keel locations and have a minimum range of 6 hexes with typically a maximum of 40. You make a test (using the first button) without targeting anybody (which is a Hard (-20) test). If you succeed, the weapon explodes in chosen hex, hitting those in it and next to it. This uses Zones, so you need to create a specific zone that encompasses these spots. Then you select to add the effect to the Zone from the chat. If you failed the test, the missile stil launches and explodes, but where it does depends on the amount of -SL (in hexes) and a d10 roll (odds it goes forward, even goes backward), thus a -3SL with 6 means it exploded three hexes before your target. When the damage is applied (to a random location), if Hull damage was done, the Nova Cannon can also deal Critical Damage - the only weapon capable of doing this.
