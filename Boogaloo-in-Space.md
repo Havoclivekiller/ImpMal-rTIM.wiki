@@ -40,7 +40,7 @@ Movement Toggle will stay and allows you to click on the field. If you click any
 Action Points are used when using Actions like Scan or Reload. Reset button is here as well. These points reset on the start of the ship's turn in Combat. You can click on the pips (left or right) to add or remove points.
 
 ### Skills
-[Skills]
+![Skills](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/skills.webp)
 
 These are the Skills the ship has that either are typical (they will always show up) or are different than the ship's Crew Rating. You can add modifiers or advances in the Modifiers tab or by adding them through Roles - Ship Members. You can test them by clicking on them.
 
@@ -48,7 +48,7 @@ These are the Skills the ship has that either are typical (they will always show
 
 Here we have three things - Ship's Stats, Crew Traits and Ship Members.
 
-[Ship Stats]
+![Ship Stats](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/shipstats.webp)
 
 Here you can see the Ship's Stats. Two things are here - Crew Rating and Crew Experience. Crew Rating can be changed here (and in the modifiers tab). Crew Experience will show up only if Ship has Experience is checked. Crew Experience isn't automated except for simple calculation.
 
@@ -56,7 +56,7 @@ Here you can see the Ship's Stats. Two things are here - Crew Rating and Crew Ex
 
 These show up only if there are any. Cost of getting one is not automated.
 
-[Ship Members]
+![Ship Members](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/shipmembers.webp)
 
 These show up only if there are any. Clicking on one will pop up the sheet.
 
@@ -70,11 +70,11 @@ This is the Combat tab. It will always default to this tab. Here most combat act
 
 Ship can perform Actions. Each will have represented Cost next to the name. After a test is made, a chat message with options will show up (if any). Some of these actions require targets (like Boarding) or additional requirements (Ramming requires you to be in a line to the target). Silent Running and Seek isn't fully automated to not reveal too much about the hidden enemies that the GM might have.
 
-[Ship Combat Stats]
+![Ship Combat Stats](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/shipcombatstats.webp)
 
 Each ship has combat stats represented here - Hull, OnFire! stacks, Fatigue/Morale, Shields and Armour. The button next to the Hull is Defy Death, shows up only if the Ship has the Defy Death option. If a ship has Armour or Shields set to Average, it will show up here as well. If a ship is Fatigued or Riots (due to Fatigue) it will show up under Fatigue.
 
-[Weapon Locations]
+![Weapon Locations](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/weaponlocations.webp)
 
 Each ship has a Weapon Configuration, here you can set where what weapon goes. Sheet doesn't take into account restrictions - like only allowing certain weapons to be in Prow location, so please be advised. Each weapon will have its buttons here to be used in combat. Also, there isn't a limit or information if a weapon was used this moment in combat, so the user will need to remember that.
 
@@ -88,19 +88,19 @@ Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to 
 
 Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight Test (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition - targeting others will require to be used by the GM (due to permissions)), Bomber Run Test (make a test to commence a Bomber Run on target voidship), Assault Boarding Test (make a test to commence an Assault Boarding on target voidship) and Reload Squadrons Test (requires Action Points to use).
 
-[TorpedoBay]
+![TorpedoBay](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/torpedobay.webp) ![TorpedoButt](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/torpedobaybuttons.webp)
 
 Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
 
 Here you can: Launch a Torpedo Salvo (only sets the weapon to be reloaded), Torpedo Salvo Test (make a test against enemy Voidship) and Reload Torpedoes (requires Action Points to use). Salvos are used when a Torpedo Salvo Test is made.
 
-[NovaCannon]
+![NovaCannon](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/novacannonbuttons.webp)
 
 This isn't in the homebrew, but was added for future and those that want to use it. Nova Cannons can only be installed in Prow or Keel locations and have a minimum range of 6 hexes with typically a maximum of 40. You make a test (using the first button) without targeting anybody (which is a Hard (-20) test). If you succeed, the weapon explodes in chosen hex, hitting those in it and next to it. This uses Zones, so you need to create a specific zone that encompasses these spots. Then you select to add the effect to the Zone from the chat. If you failed the test, the missile stil launches and explodes, but where it does depends on the amount of -SL (in hexes) and a d10 roll (odds it goes forward, even goes backward), thus a -3SL with 6 means it exploded three hexes before your target. When the damage is applied (to a random location), if Hull damage was done, the Nova Cannon can also deal Critical Damage - the only weapon capable of doing this. Also, the weapon requires a Reload each time it is used.
 
 ## Roles Tab
 
-[RoleTab]
+![RoleTab](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/roletab.webp)
 
 This shows up only if there are any Roles on the Ship. Here you can make tests with Ship Roles and assign Ship Members to them. When a Ship Role Test is made, it will reset the Cooldown, which goes up at the start of the ship's turn in combat (or if you click or right click the Cooldown). If there are no Ship Members, the Assign button will not show up, otherwise you can assign someone and Skill/Specialization fields will show up. You can select a Skill here and it will apply that character's skill Advances to the Ship, as well as Specialization Advances if they have any in that Skill (Specialization). Only the highest is taken from all Roles.
 
@@ -125,7 +125,7 @@ You can change values here to modify the ship however you like, especially if yo
 Typical Effects tab from other sheets. However, with the change that it has Conditions for the Ship - Evasive Maneuvers, Silent Running and Escort Voidship (Fighter). Each granting the bonuses/penalties connected to them. You can even specify the SL penalty for Evasive Maneuvers. Only Escort Voidship can be taken more than once.
 
 # Ship Parts
-[shippart]
+![shippart](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/shipparts.webp)
 
 Each item for the Ship is made from a single class item - Ship Part, which has a type - weapon, hull, component, etc. The type cannot be changed when its added to a Ship to not cause issues.
 
@@ -140,7 +140,7 @@ In Actor Settings, in the header bar, you can change specific Actor's automation
 In Game Settings, you can set changes to how certain things are handled in the automation like should Size be added to damage, etc. Also, this shows the Critical and Catastrophic Damage tables. You need to import them into the world for them to work.
 
 # Test Dialog
-[Test Dialog]
+![Test Dialog](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/testdalog.webp)
 
 Each Test Dialog can have special options (like Half Range or choosing how many Squadrons are nearby in Dogfight). The main one shows either one (yours) or two (if you targeted someone before clicking) ships with corresponding buttons for Detection, Evasion or Turret Ratings (target values will reduce the Modifier).
 
