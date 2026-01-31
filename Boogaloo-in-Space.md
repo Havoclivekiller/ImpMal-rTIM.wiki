@@ -40,6 +40,8 @@ Movement Toggle will stay and allows you to click on the field. If you click any
 Action Points are used when using Actions like Scan or Reload. Reset button is here as well. These points reset on the start of the ship's turn in Combat. You can click on the pips (left or right) to add or remove points.
 
 ### Skills
+[Skills]
+
 These are the Skills the ship has that either are typical (they will always show up) or are different than the ship's Crew Rating. You can add modifiers or advances in the Modifiers tab or by adding them through Roles - Ship Members. You can test them by clicking on them.
 
 ## Ship Tab
