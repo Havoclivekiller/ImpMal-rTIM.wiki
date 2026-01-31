@@ -1,5 +1,7 @@
 # [Homebrew Source](https://drive.google.com/file/d/1J63hge5G9j-mBwTZoYMCjfpiOA4KZdgP/view?usp=drive_link) 
 
+[![Void Combat Showcase](https://img.youtube.com/vi/anTNewU_SfU/hqdefault.jpg)](https://youtu.be/anTNewU_SfU)
+
 Void Combat is automated as much as it can, based on the homebrew source. Please check the homebrew first before making issues that something is not working.
 
 # Hex Maps
