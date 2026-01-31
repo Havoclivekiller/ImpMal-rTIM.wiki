@@ -35,7 +35,7 @@ Movement Toggle will stay and allows you to click on the field. If you click any
 
 ### Action Points
 
-[Action Points]
+![Action Points](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/actionpoints.webp)
 
 Action Points are used when using Actions like Scan or Reload. Reset button is here as well. These points reset on the start of the ship's turn in Combat. You can click on the pips (left or right) to add or remove points.
 
@@ -66,7 +66,7 @@ These show up only if there are any. Clicking on one will pop up the sheet.
 
 This is the Combat tab. It will always default to this tab. Here most combat actions will take place. Also, Critical/Catastrophic Damage items will show up here.
 
-[Actions]
+![Actions](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/actions.webp) ![ActionMinions](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/actionsminion.webp)
 
 Ship can perform Actions. Each will have represented Cost next to the name. After a test is made, a chat message with options will show up (if any). Some of these actions require targets (like Boarding) or additional requirements (Ramming requires you to be in a line to the target). Silent Running and Seek isn't fully automated to not reveal too much about the hidden enemies that the GM might have.
 
