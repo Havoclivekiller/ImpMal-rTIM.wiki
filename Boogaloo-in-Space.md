@@ -36,4 +36,22 @@ Movement Toggle will stay and allows you to click on the field. If you click any
 Action Points are used when using Actions like Scan or Reload. Reset button is here as well. These points reset on the start of the ship's turn in Combat. You can click on the pips (left or right) to add or remove points.
 
 ### Skills
-These are the Skills the ship has that either are typical (they will always show up) or are different than the ship's Crew Rating. You can add modifiers or advances in the Modifiers tab or by adding them through Roles - Ship Members. You can test them 
+These are the Skills the ship has that either are typical (they will always show up) or are different than the ship's Crew Rating. You can add modifiers or advances in the Modifiers tab or by adding them through Roles - Ship Members. You can test them by clicking on them.
+
+## Ship Tab
+
+Here we have three things - Ship's Stats, Crew Traits and Ship Members.
+
+[Ship Stats]
+
+Here you can see the Ship's Stats. Two things are here - Crew Rating and Crew Experience. Crew Rating can be changed here (and in the modifiers tab). Crew Experience will show up only if Ship has Experience is checked. Crew Experience isn't automated except for simple calculation.
+
+[Crew Traits]
+
+These show up only if there are any. Cost of getting one is not automated.
+
+[Ship Members]
+
+These show up only if there are any. Clicking on one will pop up the sheet.
+
+## Combat Tab
