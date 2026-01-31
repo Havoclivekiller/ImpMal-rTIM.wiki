@@ -1,6 +1,6 @@
 # [Homebrew Source](https://drive.google.com/file/d/1J63hge5G9j-mBwTZoYMCjfpiOA4KZdgP/view?usp=drive_link) 
 
-Check out the Showcase!
+Check out the [Showcase](https://youtu.be/anTNewU_SfU)!
 
 [![Void Combat Showcase](https://img.youtube.com/vi/anTNewU_SfU/hqdefault.jpg)](https://youtu.be/anTNewU_SfU)
 
