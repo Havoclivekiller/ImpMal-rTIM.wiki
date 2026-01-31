@@ -136,7 +136,7 @@ Each Test Dialog can have special options (like Half Range or choosing how many 
 # Chat Messages
 [Img]
 
-When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. Those that target other ships can only be used by the GM (due to permissions).
+When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. Those that target other ships can only be used by the GM (due to permissions). Others like Roles will have their automation tied to tests and buttons on the sheet (next to them), so you will need to fiddle around. 
 
 # Scripting
 There is an additional option - Voidship Options which is for Actions, it is called before VoidshipMessage is posted. You can check the `voidship-message-model.js` to see what options are handled by which Action. You can also check the `active-effects.js` to see examples for this as well as for others.
