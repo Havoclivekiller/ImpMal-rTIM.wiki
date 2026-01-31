@@ -7,18 +7,18 @@ Check out the [Showcase](https://youtu.be/anTNewU_SfU)!
 Void Combat is automated as much as it can, based on the homebrew source. Please check the homebrew first before making issues that something is not working.
 
 # Hex Maps
-[Hex map]
+![Hex map](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/hexmap.webp)
 
 Void combat takes place on Hexes. It should work no matter if the hexes are row or column. If squares are used, many QoL and features will not work properly, so be advised.
 
 # Ship Sheet
-[Main Sheet]
+![Main Sheet](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/mainsheet.webp)
 
 Each Voidship is represented by the Ship Sheet.
 
 ## Header
 
-[Header Sheet]
+![Header Sheet](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/headersheet.webp)
 
 At top you have the name and image representing the Actor (Ship). Two things will always be here - Ship Type and Faction. You can set Ship Type in Modifiers tab, while Faction you can either write in manually or drag a Faction item onto the sheet. Ship Hull will only show up if a Ship Hull Item was dropped onto the sheet, you can only have one of those thus dropping another will overwrite what is there and recalculate things. If you don't want to create a hull for every ship, you can edit values in Modifiers tab to make it easier and quicker. Fate Points show up only if Ship is Fated option is selected in Modifiers tab. These points are automatically used like normal Fate Points, but their maximum is set in the Modifiers tab.
 
@@ -52,7 +52,7 @@ Here we have three things - Ship's Stats, Crew Traits and Ship Members.
 
 Here you can see the Ship's Stats. Two things are here - Crew Rating and Crew Experience. Crew Rating can be changed here (and in the modifiers tab). Crew Experience will show up only if Ship has Experience is checked. Crew Experience isn't automated except for simple calculation.
 
-[Crew Traits]
+![Crew Traits](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/crewtraits.webp)
 
 These show up only if there are any. Cost of getting one is not automated.
 
@@ -62,7 +62,7 @@ These show up only if there are any. Clicking on one will pop up the sheet.
 
 ## Combat Tab
 
-[Combat Tab]
+![Combat Tab](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/combattab.webp)
 
 This is the Combat tab. It will always default to this tab. Here most combat actions will take place. Also, Critical/Catastrophic Damage items will show up here.
 
@@ -78,11 +78,11 @@ Each ship has combat stats represented here - Hull, OnFire! stacks, Fatigue/Mora
 
 Each ship has a Weapon Configuration, here you can set where what weapon goes. Sheet doesn't take into account restrictions - like only allowing certain weapons to be in Prow location, so please be advised. Each weapon will have its buttons here to be used in combat. Also, there isn't a limit or information if a weapon was used this moment in combat, so the user will need to remember that.
 
-[MacroLances]
+![MacroLances](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/macro.webp) ![MacroButtons](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/macrolancesbuttons.webp)
 
 Macrobatteries and Lances share the same buttons. Attack and two preview. Attack needs a target to work and will take into consideration things like range but not if the target is in the cone of attack (like prow cone of 30 degrees), you need to check for that with Preview. Preview will show how far and what cone a weapon can shoot, while the half button will halve the range to see when you get the bonus for half range.
 
-[LandingBay]
+![LandingBay](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/landingbay.webp) ![LandingBayButtons](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/landingbaybuttons.webp)
 
 Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
 
@@ -106,7 +106,7 @@ This shows up only if there are any Roles on the Ship. Here you can make tests w
 
 ## Components Tab
 
-[ComponentsTab]
+![ComponentsTab](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/componentstab.webp)
 
 This shows p only if there are any Components on the Ship. Here you can see how many Ship Points the ship is worth and how much Space the components (or others) use up. Essential Components must be swapped, as there can only be one of the subtype (like only one Bridge). Supplemental are divided by Combat and NonCombat. The pips indicate the cost in Ship Points.
 
@@ -120,7 +120,7 @@ You can change values here to modify the ship however you like, especially if yo
 
 ## Effects Tab
 
-[EffectsTab]
+![EffectsTab](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/effectstab.webp)
 
 Typical Effects tab from other sheets. However, with the change that it has Conditions for the Ship - Evasive Maneuvers, Silent Running and Escort Voidship (Fighter). Each granting the bonuses/penalties connected to them. You can even specify the SL penalty for Evasive Maneuvers. Only Escort Voidship can be taken more than once.
 
@@ -130,7 +130,7 @@ Typical Effects tab from other sheets. However, with the change that it has Cond
 Each item for the Ship is made from a single class item - Ship Part, which has a type - weapon, hull, component, etc. The type cannot be changed when its added to a Ship to not cause issues.
 
 # Actor Settings
-[Actor Settings]
+![Actor Settings](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/actorsettings.webp)
 
 In Actor Settings, in the header bar, you can change specific Actor's automation as well as adding path to a sound that is used for Movement (when using the button).
 
