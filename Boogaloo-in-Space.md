@@ -80,7 +80,7 @@ Macrobatteries and Lances share the same buttons. Attack and two preview. Attack
 
 Voidcraft aren't fully supported. Please use some tokens like vehicle sheets to represent them on the scene.
 
-Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight Test (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition), Bomber Run Test (make a test to commence a Bomber Run on target voidship), Assault Boarding Test (make a test to commence an Assault Boarding on target voidship) and Reload Squadrons Test (requires Action Points to use).
+Here you can: Launch a Squadron (only sets the weapon to be reloaded), Dogfight Test (make a test against enemy Voidship for the Fighter Dogfight test), Escort Voidship (target yourself to grant the Escort Voidship condition - targeting others will require to be used by the GM (due to permissions)), Bomber Run Test (make a test to commence a Bomber Run on target voidship), Assault Boarding Test (make a test to commence an Assault Boarding on target voidship) and Reload Squadrons Test (requires Action Points to use).
 
 [TorpedoBay]
 
@@ -121,16 +121,22 @@ Typical Effects tab from other sheets. However, with the change that it has Cond
 # Actor Settings
 [Actor Settings]
 
+In Actor Settings, in the header bar, you can change specific Actor's automation as well as adding path to a sound that is used for Movement (when using the button).
+
 # Module Settings
 [Module Settings]
+
+In Game Settings, you can set changes to how certain things are handled in the automation like should Size be added to damage, etc. Also, this shows the Critical and Catastrophic Damage tables. You need to import them into the world for them to work.
 
 # Test Dialog
 [Test Dialog]
 
+Each Test Dialog can have special options (like Half Range or choosing how many Squadrons are nearby in Dogfight). The main one shows either one (yours) or two (if you targeted someone before clicking) ships with corresponding buttons for Detection, Evasion or Turret Ratings (target values will reduce the Modifier).
+
 # Chat Messages
 [Img]
 
-When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. 
+When an Action is made, most of them will have an Voidship Options message show up in chat that you can click. Those that target other ships can only be used by the GM (due to permissions).
 
 # Scripting
 There is an additional option - Voidship Options which is for Actions, it is called before VoidshipMessage is posted. You can check the `voidship-message-model.js` to see what options are handled by which Action. You can also check the `active-effects.js` to see examples for this as well as for others.
