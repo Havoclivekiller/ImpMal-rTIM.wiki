@@ -23,11 +23,11 @@ Each Voidship is represented by the Ship Sheet.
 At top you have the name and image representing the Actor (Ship). Two things will always be here - Ship Type and Faction. You can set Ship Type in Modifiers tab, while Faction you can either write in manually or drag a Faction item onto the sheet. Ship Hull will only show up if a Ship Hull Item was dropped onto the sheet, you can only have one of those thus dropping another will overwrite what is there and recalculate things. If you don't want to create a hull for every ship, you can edit values in Modifiers tab to make it easier and quicker. Fate Points show up only if Ship is Fated option is selected in Modifiers tab. These points are automatically used like normal Fate Points, but their maximum is set in the Modifiers tab.
 
 ### Movement
-[Movement Points]
+![Movement Points](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/movementpoints.webp)
 
 Each ship (except for stations) have Movement Points. The divider shows how many Movement Points the ship needs to use before ending its turn (for odd number of points - this can be changed in the module settings). There are three buttons here - Movement Preview, Movement Toggle and Reset Movement. Last is self-explanatory. These points are also reset on the start of the ship's turn in combat. Movement Points aren't used outside of Combat. You can click on the pips (left or right) to add or remove points.
 
-[Movement Preview]
+![Movement Preview](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/movementpreview.webp)
 
 If you click Movement Preview or Movement Toggle, the token in the active scene will show movement range of the Ship, based on its Movement Actions and Turn Rating. It doesn't take into consideration things like Zones with more costly movement nor if the ship's movement is cheaper. Movement Preview will disappear after two seconds, after that you can use it again.
 
@@ -112,9 +112,9 @@ This shows p only if there are any Components on the Ship. Here you can see how 
 
 ## Modifiers Tab
 
-[Modifiers]
+![Modifiers](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/modifierstab1.webp)
 
-[Modifiers2]
+![Modifiers2](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/modifierstab2.webp)
 
 You can change values here to modify the ship however you like, especially if you do not use a Hull. Each option has a tooltip to indicate what it does. These changes can be modified by things like components. Also, you can add/modify/remove Bonuses - these are granted by various automations but you can do whatever you want with them.
 
@@ -135,7 +135,7 @@ Each item for the Ship is made from a single class item - Ship Part, which has a
 In Actor Settings, in the header bar, you can change specific Actor's automation as well as adding path to a sound that is used for Movement (when using the button).
 
 # Module Settings
-[Module Settings]
+![Module Settings](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/modulesettngs.webp)
 
 In Game Settings, you can set changes to how certain things are handled in the automation like should Size be added to damage, etc. Also, this shows the Critical and Catastrophic Damage tables. You need to import them into the world for them to work.
 
