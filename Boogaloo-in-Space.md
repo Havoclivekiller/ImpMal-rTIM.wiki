@@ -104,6 +104,8 @@ This isn't in the homebrew, but was added for future and those that want to use 
 
 This shows up only if there are any Roles on the Ship. Here you can make tests with Ship Roles and assign Ship Members to them. When a Ship Role Test is made, it will reset the Cooldown, which goes up at the start of the ship's turn in combat (or if you click or right click the Cooldown). If there are no Ship Members, the Assign button will not show up, otherwise you can assign someone and Skill/Specialization fields will show up. You can select a Skill here and it will apply that character's skill Advances to the Ship, as well as Specialization Advances if they have any in that Skill (Specialization). Only the highest is taken from all Roles.
 
+WARNING! You need to add a Specialisation Item onto the sheet (or add it manually by going to Modifiers section) for them to show up.
+
 ## Components Tab
 
 ![ComponentsTab](https://github.com/Havoclivekiller/ImpMal-rTIM/blob/main/images/voidcombat/componentstab.webp)
